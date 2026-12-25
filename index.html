@@ -24,6 +24,7 @@ button{cursor:pointer;transition:transform .15s}button:hover{transform:scale(1.0
 @keyframes run{to{transform:translateX(-100%)}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}#tape div{padding:0;white-space:normal}#bg{display:none}}
 a.news{display:block;color:inherit;text-decoration:none}
+#list.one{grid-template-columns:minmax(0,1fr)}#list.one .card:hover{transform:none}
 </style></head><body><canvas id="bg" aria-hidden="true"></canvas><main>
 <h1>Trade<b>Lens</b></h1><div class="mut" id="status">Loading…</div>
 <p class="note">Signals come from one simple rule on daily prices. They are not financial advice, and you can lose money. Past test results do not guarantee future results.</p>
@@ -49,7 +50,7 @@ c.appendChild(el("div","Past test since "+p.since+": "+p.wins+" of "+p.trades+" 
 c.appendChild(el("div","Rule "+p.rule+"% · buy and hold "+p.hold+"%"));
 c.appendChild(el("div","Worst closed trade "+p.worst+"%","mut"));
 list.appendChild(c)});
-if(cur=="News"){var N=D.news||[];if(!N.length)list.appendChild(el("p","No news yet. It appears after the bot’s next run.","mut"));
+list.className=cur=="News"?"one":"";if(cur=="News"){var N=D.news||[];if(!N.length)list.appendChild(el("p","No news yet. It appears after the bot’s next run.","mut"));
 N.forEach(function(n,i){if(!/^https?:\/\//.test(n.link))return;var a=el("a",null,"card news");a.href=n.link;a.target="_blank";a.rel="noopener";a.style.animationDelay=Math.min(i,10)*.05+"s";
 a.appendChild(el("b",n.title));a.appendChild(el("div",n.source+(n.ts?" · "+new Date(n.ts).toLocaleString([], {day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):""),"mut"));list.appendChild(a)})}
 var run=document.getElementById("run");run.textContent="";Object.values(D.markets).forEach(function(m){var s=m.signals[m.signals.length-1];run.appendChild(el("span",m.name+" "+Number(m.price.toPrecision(6)).toLocaleString()+(s?" · last signal "+s.type:""),s?s.type:""))})}
