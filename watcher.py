@@ -6,6 +6,8 @@ Rule: BUY when the 20-day average crosses above the 50-day average and RSI(14) i
 import json
 import os
 import time
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -26,6 +28,14 @@ MARKETS = {
 FAST, SLOW, RSI_DAYS, RSI_MAX = 20, 50, 14, 70
 COST = 0.001  # assumed 0.1% cost on each buy and each sell; your broker may charge more
 DATA_FILE = "data.json"
+NEWS_FEEDS = {
+    "Yahoo Finance": "https://finance.yahoo.com/news/rssindex",
+    "CNBC": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+    "FXStreet": "https://www.fxstreet.com/rss/news",
+    "Investing.com": "https://www.investing.com/rss/news_1.rss",
+    "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "Cointelegraph": "https://cointelegraph.com/rss",
+}
 
 
 def fetch(symbol):
@@ -44,6 +54,45 @@ def fetch(symbol):
         if c and day(t) < today:
             bars[day(t)] = (day(t), o or c, c)
     return [bars[d] for d in sorted(bars)]
+
+
+def parse_news(xml, source):
+    """Return up to 8 headlines from one RSS feed."""
+    items = []
+    for it in ET.fromstring(xml).iter("item"):
+        title = " ".join((it.findtext("title") or "").split())
+        link = (it.findtext("link") or "").strip()
+        text = (it.findtext("pubDate") or "").strip()
+        try:
+            try:
+                when = parsedate_to_datetime(text)
+            except (TypeError, ValueError):
+                when = datetime.fromisoformat(text.replace("Z", "+00:00"))
+            if when.tzinfo is None:
+                when = when.replace(tzinfo=timezone.utc)
+            ts = int(when.timestamp() * 1000)
+        except ValueError:
+            ts = 0
+        if title and link.startswith(("https://", "http://")):
+            items.append({"title": title[:200], "link": link, "source": source, "ts": ts})
+    return sorted(items, key=lambda x: x["ts"], reverse=True)[:8]
+
+
+def get_news(old):
+    """Read every news feed. A broken feed keeps its previous headlines."""
+    news = []
+    for source, url in NEWS_FEEDS.items():
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 TradeLens"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                items = parse_news(r.read(), source)
+            if not items:
+                raise ValueError("no headlines")
+        except Exception as e:
+            print(f"WARNING: news from {source}: {e}")
+            items = [x for x in old if x["source"] == source]
+        news += items
+    return sorted(news, key=lambda x: x["ts"], reverse=True)
 
 
 def sma(values, i, n):
@@ -145,7 +194,8 @@ def main():
     if not any(not m.get("stale") for m in markets.values()):
         raise SystemExit("No market could be read; keeping the old data.")
     with open(DATA_FILE, "w", encoding="utf-8") as f:
-        json.dump({"updated": int(time.time() * 1000), "markets": markets, "sent": sent}, f, indent=1)
+        json.dump({"updated": int(time.time() * 1000), "markets": markets, "sent": sent,
+                   "news": get_news(old.get("news", []))}, f, indent=1)
 
 
 if __name__ == "__main__":
