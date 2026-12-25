@@ -1,0 +1,30 @@
+name: TradeLens watcher
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: tradelens
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python watcher.py
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Save data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "tradelens-bot"
+          git config user.email "tradelens-bot@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || (git commit -m "update signals" && git push && (gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || true))
