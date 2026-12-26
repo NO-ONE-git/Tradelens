@@ -1,5 +1,5 @@
 {
- "updated": 1798278960301,
+ "updated": 1798302208281,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -436,6 +436,12 @@
  },
  "news": [
   {
+   "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798286400000
+  },
+  {
    "title": "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets",
    "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
    "source": "Investing.com",
@@ -488,12 +494,6 @@
    "link": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
    "source": "Investing.com",
    "ts": 1798186029000
-  },
-  {
-   "title": "6 of the biggest crypto security questions this year",
-   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798163340000
   },
   {
    "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
