@@ -1,5 +1,5 @@
 {
- "updated": 1798302208281,
+ "updated": 1798318373515,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -436,6 +436,12 @@
  },
  "news": [
   {
+   "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798308000000
+  },
+  {
    "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
    "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -482,12 +488,6 @@
    "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "ts": 1798191745000
-  },
-  {
-   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798188247000
   },
   {
    "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
