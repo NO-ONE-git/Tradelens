@@ -38,11 +38,16 @@ var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+(wait||0);o.frequ
 g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.35);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+.35)}
 function el(tag,text,cls){var e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e}
 var LIVE={};
-function paint(){Object.keys(LIVE).forEach(function(k){var c=document.querySelector('.card[data-k="'+k+'"]');if(!c)return;var q=LIVE[k],fresh=Date.now()-q.t<45000;
+function paint(){Object.keys(LIVE).forEach(function(k){var c=document.querySelector('.card[data-k="'+k+'"]');if(!c)return;var q=LIVE[k],l=c.querySelector(".live");if(!q.p){l.textContent="Live price not available on this network; showing daily close";return}var fresh=Date.now()-q.t<90000;
 c.querySelector(".price").textContent=q.p.toLocaleString(undefined,{maximumFractionDigits:2});
-var l=c.querySelector(".live");l.textContent=fresh?"● LIVE price (Coinbase)":"Live price paused; showing the last one received";l.style.color=fresh?"#34d399":""})}
-function live(){["BTC-USD","ETH-USD"].forEach(function(k){fetch("https://api.coinbase.com/v2/prices/"+k+"/spot",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var p=Number(j.data.amount);if(p>0){LIVE[k]={p:p,t:Date.now()};paint()}}).catch(paint)})}
-live();setInterval(live,10000);
+l.textContent=fresh?"● LIVE price ("+q.src+")":"Live price paused; showing the last one received";l.style.color=fresh?"#34d399":""})}
+function getJSON(u){var c=new AbortController();setTimeout(function(){c.abort()},8000);return fetch(u,{cache:"no-store",signal:c.signal}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function got(k,p,src){if(!(p>0))throw 0;LIVE[k]={p:p,t:Date.now(),src:src};paint()}
+function live(){var ids={"BTC-USD":"bitcoin","ETH-USD":"ethereum"};
+Object.keys(ids).forEach(function(k){getJSON("https://api.coinbase.com/v2/prices/"+k+"/spot").then(function(j){got(k,Number(j.data.amount),"Coinbase")})
+.catch(function(){return getJSON("https://api.coingecko.com/api/v3/simple/price?vs_currencies=usd&ids="+ids[k]).then(function(j){got(k,Number(j[ids[k]].usd),"CoinGecko")})})
+.catch(function(){if(!LIVE[k])LIVE[k]={p:0};paint()})})}
+live();setInterval(live,30000);
 function draw(){
 var tabs=document.getElementById("tabs"),list=document.getElementById("list");tabs.textContent="";list.textContent="";
 ["All","Gold","Stocks","Forex","Crypto","News"].forEach(function(g){var b=el("button",g,g==cur?"on":"");b.onclick=function(){cur=g;draw()};tabs.appendChild(b)});
