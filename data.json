@@ -1,5 +1,5 @@
 {
- "updated": 1798382108372,
+ "updated": 1798400713769,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -298,9 +298,9 @@
   "NGN=X": {
    "name": "USD/NGN",
    "group": "Forex",
-   "price": 1394.949951171875,
-   "date": "2026-12-26",
-   "rsi": 86.1,
+   "price": 1398.010009765625,
+   "date": "2026-12-24",
+   "rsi": 91.7,
    "signals": [
     {
      "type": "SELL",
@@ -332,7 +332,7 @@
     "trades": 8,
     "wins": 2,
     "rule": -5.7,
-    "hold": 235.2,
+    "hold": 236.0,
     "worst": -2.4,
     "since": "2022-03-07"
    }
@@ -436,6 +436,12 @@
  },
  "news": [
   {
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798394400000
+  },
+  {
    "title": "The West is building walls. Build your plan B first",
    "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -482,12 +488,6 @@
    "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "ts": 1798214698000
-  },
-  {
-   "title": "Here\u2019s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798205618000
   },
   {
    "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
