@@ -1,12 +1,12 @@
 {
- "updated": 1798332352962,
+ "updated": 1798355588240,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
    "group": "Gold",
-   "price": 3646.699951171875,
+   "price": 3651.5,
    "date": "2026-12-24",
-   "rsi": 37.4,
+   "rsi": 37.9,
    "signals": [
     {
      "type": "SELL",
@@ -38,7 +38,7 @@
     "trades": 6,
     "wins": 3,
     "rule": 60.6,
-    "hold": 82.6,
+    "hold": 82.9,
     "worst": -2.2,
     "since": "2022-03-09"
    }
@@ -214,9 +214,9 @@
   "GBPUSD=X": {
    "name": "GBP/USD",
    "group": "Forex",
-   "price": 1.2796396017074585,
-   "date": "2026-12-26",
-   "rsi": 32.3,
+   "price": 1.275022268295288,
+   "date": "2026-12-24",
+   "rsi": 28.7,
    "signals": [
     {
      "type": "SELL",
@@ -248,7 +248,7 @@
     "trades": 8,
     "wins": 3,
     "rule": 4.1,
-    "hold": -2.6,
+    "hold": -3.0,
     "worst": -1.9,
     "since": "2022-03-07"
    }
@@ -340,9 +340,9 @@
   "BTC-USD": {
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49856.12890625,
-   "date": "2026-12-25",
-   "rsi": 59.0,
+   "price": 49297.64453125,
+   "date": "2026-12-26",
+   "rsi": 55.3,
    "signals": [
     {
      "type": "SELL",
@@ -374,7 +374,7 @@
     "trades": 13,
     "wins": 4,
     "rule": -23.7,
-    "hold": 11.6,
+    "hold": 10.4,
     "worst": -19.1,
     "since": "2022-02-15"
    }
@@ -382,9 +382,9 @@
   "ETH-USD": {
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1587.82470703125,
-   "date": "2026-12-25",
-   "rsi": 62.5,
+   "price": 1578.08056640625,
+   "date": "2026-12-26",
+   "rsi": 60.8,
    "signals": [
     {
      "type": "SELL",
@@ -416,7 +416,7 @@
     "trades": 9,
     "wins": 4,
     "rule": 14.9,
-    "hold": -50.2,
+    "hold": -50.5,
     "worst": -28.5,
     "since": "2022-02-15"
    }
