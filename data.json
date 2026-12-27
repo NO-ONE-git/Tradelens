@@ -1,5 +1,5 @@
 {
- "updated": 1798318373515,
+ "updated": 1798332352962,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -214,9 +214,9 @@
   "GBPUSD=X": {
    "name": "GBP/USD",
    "group": "Forex",
-   "price": 1.275022268295288,
-   "date": "2026-12-24",
-   "rsi": 28.7,
+   "price": 1.2796396017074585,
+   "date": "2026-12-26",
+   "rsi": 32.3,
    "signals": [
     {
      "type": "SELL",
@@ -248,7 +248,7 @@
     "trades": 8,
     "wins": 3,
     "rule": 4.1,
-    "hold": -3.0,
+    "hold": -2.6,
     "worst": -1.9,
     "since": "2022-03-07"
    }
@@ -298,9 +298,9 @@
   "NGN=X": {
    "name": "USD/NGN",
    "group": "Forex",
-   "price": 1398.010009765625,
-   "date": "2026-12-24",
-   "rsi": 91.7,
+   "price": 1394.949951171875,
+   "date": "2026-12-26",
+   "rsi": 86.1,
    "signals": [
     {
      "type": "SELL",
@@ -332,7 +332,7 @@
     "trades": 8,
     "wins": 2,
     "rule": -5.7,
-    "hold": 236.0,
+    "hold": 235.2,
     "worst": -2.4,
     "since": "2022-03-07"
    }
@@ -374,9 +374,9 @@
     "trades": 13,
     "wins": 4,
     "rule": -23.7,
-    "hold": 16.8,
+    "hold": 11.6,
     "worst": -19.1,
-    "since": "2022-02-14"
+    "since": "2022-02-15"
    }
   },
   "ETH-USD": {
@@ -416,9 +416,9 @@
     "trades": 9,
     "wins": 4,
     "rule": 14.9,
-    "hold": -46.0,
+    "hold": -50.2,
     "worst": -28.5,
-    "since": "2022-02-14"
+    "since": "2022-02-15"
    }
   }
  },
