@@ -1,12 +1,12 @@
 {
- "updated": 1798400713769,
+ "updated": 1798415478887,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
    "group": "Gold",
-   "price": 3651.5,
+   "price": 3646.699951171875,
    "date": "2026-12-24",
-   "rsi": 37.9,
+   "rsi": 37.4,
    "signals": [
     {
      "type": "SELL",
@@ -38,7 +38,7 @@
     "trades": 6,
     "wins": 3,
     "rule": 60.6,
-    "hold": 82.9,
+    "hold": 82.6,
     "worst": -2.2,
     "since": "2022-03-09"
    }
