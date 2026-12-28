@@ -1,5 +1,5 @@
 {
- "updated": 1798415478887,
+ "updated": 1798439288587,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -38,9 +38,9 @@
     "trades": 6,
     "wins": 3,
     "rule": 60.6,
-    "hold": 82.6,
+    "hold": 81.9,
     "worst": -2.2,
-    "since": "2022-03-09"
+    "since": "2022-03-10"
    }
   },
   "AAPL": {
@@ -206,9 +206,9 @@
     "trades": 10,
     "wins": 4,
     "rule": 7.4,
-    "hold": -2.0,
+    "hold": -2.3,
     "worst": -2.4,
-    "since": "2022-03-07"
+    "since": "2022-03-08"
    }
   },
   "GBPUSD=X": {
@@ -248,9 +248,9 @@
     "trades": 8,
     "wins": 3,
     "rule": 4.1,
-    "hold": -3.0,
+    "hold": -2.9,
     "worst": -1.9,
-    "since": "2022-03-07"
+    "since": "2022-03-08"
    }
   },
   "JPY=X": {
@@ -290,9 +290,9 @@
     "trades": 4,
     "wins": 4,
     "rule": 9.7,
-    "hold": 40.0,
+    "hold": 39.5,
     "worst": 0.1,
-    "since": "2022-03-07"
+    "since": "2022-03-08"
    }
   },
   "NGN=X": {
@@ -332,9 +332,9 @@
     "trades": 8,
     "wins": 2,
     "rule": -5.7,
-    "hold": 236.0,
+    "hold": 235.9,
     "worst": -2.4,
-    "since": "2022-03-07"
+    "since": "2022-03-08"
    }
   },
   "BTC-USD": {
@@ -374,9 +374,9 @@
     "trades": 13,
     "wins": 4,
     "rule": -23.7,
-    "hold": 10.4,
+    "hold": 12.0,
     "worst": -19.1,
-    "since": "2022-02-15"
+    "since": "2022-02-16"
    }
   },
   "ETH-USD": {
@@ -416,9 +416,9 @@
     "trades": 9,
     "wins": 4,
     "rule": 14.9,
-    "hold": -50.5,
+    "hold": -49.6,
     "worst": -28.5,
-    "since": "2022-02-15"
+    "since": "2022-02-16"
    }
   }
  },
@@ -435,6 +435,48 @@
   "ETH-USD": "2026-10-19 SELL"
  },
  "news": [
+  {
+   "title": "Here\u2019s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798437600000
+  },
+  {
+   "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
+   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798433419000
+  },
+  {
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798428504000
+  },
+  {
+   "title": "Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness",
+   "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
+   "source": "Investing.com",
+   "ts": 1798426691000
+  },
+  {
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "source": "CNBC",
+   "ts": 1798424942000
+  },
+  {
+   "title": "Yen briefly hits 5-month low after BOJ policy signals",
+   "link": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
+   "source": "Investing.com",
+   "ts": 1798424482000
+  },
+  {
+   "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
+   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798422083000
+  },
   {
    "title": "The $10B question: Where is crypto safe after 2026?",
    "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -460,34 +502,10 @@
    "ts": 1798308000000
   },
   {
-   "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
-   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798286400000
-  },
-  {
    "title": "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets",
    "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
    "source": "Investing.com",
    "ts": 1798270432000
-  },
-  {
-   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798235446000
-  },
-  {
-   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-   "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798221600000
-  },
-  {
-   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798214698000
   },
   {
    "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
@@ -526,18 +544,6 @@
    "ts": 1798118084000
   },
   {
-   "title": "U.S. dollar firms after hotter-than-expected inflation data",
-   "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-   "source": "Investing.com",
-   "ts": 1798064966000
-  },
-  {
-   "title": "Latin American currencies mixed as inflation pressures persist",
-   "link": "https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
-   "source": "Investing.com",
-   "ts": 1798041828000
-  },
-  {
    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
    "source": "CNBC",
@@ -572,12 +578,6 @@
    "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
    "source": "CNBC",
    "ts": 1797887155000
-  },
-  {
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "source": "CNBC",
-   "ts": 1797654526000
   }
  ]
 }
