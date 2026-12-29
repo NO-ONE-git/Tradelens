@@ -1,5 +1,5 @@
 {
- "updated": 1798536788209,
+ "updated": 1798567150498,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -436,70 +436,88 @@
  },
  "news": [
   {
-   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-   "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ts": 1798532949000
+   "ts": 1798566109000
   },
   {
-   "title": "Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions",
-   "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
-   "source": "Investing.com",
-   "ts": 1798530344000
+   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798563151000
   },
   {
-   "title": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
+   "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO",
+   "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798556400000
+  },
+  {
+   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+   "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+   "source": "CNBC",
+   "ts": 1798555867000
+  },
+  {
+   "title": "Dollar slips in thin trading as Fed minutes loom",
    "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
    "source": "Investing.com",
-   "ts": 1798525820000
+   "ts": 1798555733000
   },
   {
-   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-   "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798520250000
+   "title": "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
+   "link": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
+   "source": "Investing.com",
+   "ts": 1798553639000
   },
   {
-   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ts": 1798503645000
+   "ts": 1798552005000
+  },
+  {
+   "title": "Here\u2019s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798550908000
+  },
+  {
+   "title": "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers",
+   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798548706000
+  },
+  {
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798546314000
+  },
+  {
+   "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%",
+   "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798542020000
+  },
+  {
+   "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
+   "link": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
+   "source": "Investing.com",
+   "ts": 1798540450000
+  },
+  {
+   "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
+   "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
+   "source": "Investing.com",
+   "ts": 1798539612000
   },
   {
    "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
    "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
    "source": "Investing.com",
    "ts": 1798496241000
-  },
-  {
-   "title": "Here\u2019s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798495147000
-  },
-  {
-   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-   "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798492485000
-  },
-  {
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798491372000
-  },
-  {
-   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798486806000
-  },
-  {
-   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798485430000
   },
   {
    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -532,22 +550,10 @@
    "ts": 1798186029000
   },
   {
-   "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
-   "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
-   "source": "Investing.com",
-   "ts": 1798151164000
-  },
-  {
    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
    "source": "CNBC",
    "ts": 1798130068000
-  },
-  {
-   "title": "Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
-   "link": "https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966",
-   "source": "Investing.com",
-   "ts": 1798129209000
   },
   {
    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
@@ -572,12 +578,6 @@
    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
    "source": "CNBC",
    "ts": 1797918780000
-  },
-  {
-   "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
-   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "source": "CNBC",
-   "ts": 1797901697000
   }
  ]
 }
