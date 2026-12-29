@@ -1,5 +1,5 @@
 {
- "updated": 1798567150498,
+ "updated": 1798587370281,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -80,9 +80,9 @@
     "trades": 8,
     "wins": 1,
     "rule": -21.6,
-    "hold": 126.5,
+    "hold": 127.4,
     "worst": -11.3,
-    "since": "2022-03-11"
+    "since": "2022-03-14"
    }
   },
   "MSFT": {
@@ -124,7 +124,7 @@
     "rule": -16.8,
     "hold": 65.1,
     "worst": -8.9,
-    "since": "2022-03-11"
+    "since": "2022-03-14"
    }
   },
   "NVDA": {
@@ -164,9 +164,9 @@
     "trades": 7,
     "wins": 3,
     "rule": 8.8,
-    "hold": 547.3,
+    "hold": 557.9,
     "worst": -6.5,
-    "since": "2022-03-11"
+    "since": "2022-03-14"
    }
   },
   "EURUSD=X": {
@@ -436,22 +436,64 @@
  },
  "news": [
   {
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "21Shares to shutter 9 US crypto ETFs in January",
+   "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ts": 1798566109000
+   "ts": 1798585360000
   },
   {
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Here\u2019s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ts": 1798563151000
+   "ts": 1798582786000
   },
   {
-   "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO",
-   "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ts": 1798556400000
+   "ts": 1798582363000
+  },
+  {
+   "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
+   "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
+   "source": "Investing.com",
+   "ts": 1798582271000
+  },
+  {
+   "title": "Polygon\u2019s $1T stablecoin year follows shift toward payments",
+   "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798582194000
+  },
+  {
+   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+   "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798581585000
+  },
+  {
+   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+   "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798579513000
+  },
+  {
+   "title": "Ethereum to pause attester slashing amid AI security concerns",
+   "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798576554000
+  },
+  {
+   "title": "Dollar reaches 22-month high as Fed minutes loom",
+   "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+   "source": "Investing.com",
+   "ts": 1798572998000
+  },
+  {
+   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798571230000
   },
   {
    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
@@ -460,58 +502,16 @@
    "ts": 1798555867000
   },
   {
-   "title": "Dollar slips in thin trading as Fed minutes loom",
-   "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
-   "source": "Investing.com",
-   "ts": 1798555733000
-  },
-  {
    "title": "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
    "link": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
    "source": "Investing.com",
    "ts": 1798553639000
   },
   {
-   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798552005000
-  },
-  {
-   "title": "Here\u2019s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798550908000
-  },
-  {
-   "title": "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers",
-   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798548706000
-  },
-  {
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798546314000
-  },
-  {
-   "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%",
-   "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798542020000
-  },
-  {
    "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
    "link": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
    "source": "Investing.com",
    "ts": 1798540450000
-  },
-  {
-   "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
-   "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
-   "source": "Investing.com",
-   "ts": 1798539612000
   },
   {
    "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
