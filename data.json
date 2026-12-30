@@ -1,12 +1,12 @@
 {
- "updated": 1798587370281,
+ "updated": 1798611745430,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
    "group": "Gold",
-   "price": 3603.10009765625,
-   "date": "2026-12-28",
-   "rsi": 34.4,
+   "price": 3564.199951171875,
+   "date": "2026-12-29",
+   "rsi": 30.9,
    "signals": [
     {
      "type": "SELL",
@@ -38,17 +38,17 @@
     "trades": 6,
     "wins": 3,
     "rule": 60.6,
-    "hold": 80.8,
+    "hold": 82.1,
     "worst": -2.2,
-    "since": "2022-03-11"
+    "since": "2022-03-13"
    }
   },
   "AAPL": {
    "name": "Apple",
    "group": "Stocks",
-   "price": 343.760009765625,
-   "date": "2026-12-28",
-   "rsi": 44.7,
+   "price": 343.3999938964844,
+   "date": "2026-12-29",
+   "rsi": 39.3,
    "signals": [
     {
      "type": "SELL",
@@ -80,7 +80,7 @@
     "trades": 8,
     "wins": 1,
     "rule": -21.6,
-    "hold": 127.4,
+    "hold": 127.1,
     "worst": -11.3,
     "since": "2022-03-14"
    }
@@ -88,9 +88,9 @@
   "MSFT": {
    "name": "Microsoft",
    "group": "Stocks",
-   "price": 463.7300109863281,
-   "date": "2026-12-28",
-   "rsi": 52.1,
+   "price": 461.8399963378906,
+   "date": "2026-12-29",
+   "rsi": 42.8,
    "signals": [
     {
      "type": "SELL",
@@ -122,7 +122,7 @@
     "trades": 5,
     "wins": 1,
     "rule": -16.8,
-    "hold": 65.1,
+    "hold": 64.4,
     "worst": -8.9,
     "since": "2022-03-14"
    }
@@ -130,9 +130,9 @@
   "NVDA": {
    "name": "Nvidia",
    "group": "Stocks",
-   "price": 141.85000610351562,
-   "date": "2026-12-28",
-   "rsi": 59.6,
+   "price": 140.11000061035156,
+   "date": "2026-12-29",
+   "rsi": 58.9,
    "signals": [
     {
      "type": "SELL",
@@ -164,7 +164,7 @@
     "trades": 7,
     "wins": 3,
     "rule": 8.8,
-    "hold": 557.9,
+    "hold": 549.8,
     "worst": -6.5,
     "since": "2022-03-14"
    }
@@ -172,9 +172,9 @@
   "EURUSD=X": {
    "name": "EUR/USD",
    "group": "Forex",
-   "price": 1.0698391199111938,
-   "date": "2026-12-28",
-   "rsi": 39.2,
+   "price": 1.0675777196884155,
+   "date": "2026-12-29",
+   "rsi": 32.0,
    "signals": [
     {
      "type": "SELL",
@@ -206,17 +206,17 @@
     "trades": 10,
     "wins": 4,
     "rule": 7.4,
-    "hold": -3.6,
+    "hold": -3.2,
     "worst": -2.4,
-    "since": "2022-03-09"
+    "since": "2022-03-10"
    }
   },
   "GBPUSD=X": {
    "name": "GBP/USD",
    "group": "Forex",
-   "price": 1.278592586517334,
-   "date": "2026-12-28",
-   "rsi": 31.0,
+   "price": 1.277791976928711,
+   "date": "2026-12-29",
+   "rsi": 28.7,
    "signals": [
     {
      "type": "SELL",
@@ -248,17 +248,17 @@
     "trades": 8,
     "wins": 3,
     "rule": 4.1,
-    "hold": -3.2,
+    "hold": -2.7,
     "worst": -1.9,
-    "since": "2022-03-09"
+    "since": "2022-03-10"
    }
   },
   "JPY=X": {
    "name": "USD/JPY",
    "group": "Forex",
-   "price": 161.90699768066406,
-   "date": "2026-12-28",
-   "rsi": 65.6,
+   "price": 162.58299255371094,
+   "date": "2026-12-29",
+   "rsi": 78.0,
    "signals": [
     {
      "type": "BUY",
@@ -290,17 +290,17 @@
     "trades": 4,
     "wins": 4,
     "rule": 9.7,
-    "hold": 39.4,
+    "hold": 39.7,
     "worst": 0.1,
-    "since": "2022-03-09"
+    "since": "2022-03-10"
    }
   },
   "NGN=X": {
    "name": "USD/NGN",
    "group": "Forex",
-   "price": 1392.9100341796875,
-   "date": "2026-12-28",
-   "rsi": 82.9,
+   "price": 1394.9599609375,
+   "date": "2026-12-29",
+   "rsi": 86.1,
    "signals": [
     {
      "type": "SELL",
@@ -332,9 +332,9 @@
     "trades": 8,
     "wins": 2,
     "rule": -5.7,
-    "hold": 234.7,
+    "hold": 235.2,
     "worst": -2.4,
-    "since": "2022-03-09"
+    "since": "2022-03-10"
    }
   },
   "BTC-USD": {
@@ -374,9 +374,9 @@
     "trades": 13,
     "wins": 4,
     "rule": -23.7,
-    "hold": 20.5,
+    "hold": 22.1,
     "worst": -19.1,
-    "since": "2022-02-17"
+    "since": "2022-02-18"
    }
   },
   "ETH-USD": {
@@ -416,9 +416,9 @@
     "trades": 9,
     "wins": 4,
     "rule": 14.9,
-    "hold": -45.6,
+    "hold": -43.6,
     "worst": -28.5,
-    "since": "2022-02-17"
+    "since": "2022-02-18"
    }
   }
  },
@@ -436,16 +436,34 @@
  },
  "news": [
   {
+   "title": "Here\u2019s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798610400000
+  },
+  {
+   "title": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+   "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+   "source": "Investing.com",
+   "ts": 1798605020000
+  },
+  {
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798603096000
+  },
+  {
+   "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
+   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798595658000
+  },
+  {
    "title": "21Shares to shutter 9 US crypto ETFs in January",
    "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "ts": 1798585360000
-  },
-  {
-   "title": "Here\u2019s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798582786000
   },
   {
    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
@@ -478,22 +496,10 @@
    "ts": 1798579513000
   },
   {
-   "title": "Ethereum to pause attester slashing amid AI security concerns",
-   "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798576554000
-  },
-  {
    "title": "Dollar reaches 22-month high as Fed minutes loom",
    "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
    "source": "Investing.com",
    "ts": 1798572998000
-  },
-  {
-   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798571230000
   },
   {
    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
@@ -542,12 +548,6 @@
    "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
    "source": "Investing.com",
    "ts": 1798270432000
-  },
-  {
-   "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
-   "link": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
-   "source": "Investing.com",
-   "ts": 1798186029000
   },
   {
    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
