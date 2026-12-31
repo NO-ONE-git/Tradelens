@@ -1,5 +1,5 @@
 {
- "updated": 1798665747433,
+ "updated": 1798684874050,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -172,9 +172,9 @@
   "EURUSD=X": {
    "name": "EUR/USD",
    "group": "Forex",
-   "price": 1.0675777196884155,
-   "date": "2026-12-29",
-   "rsi": 32.0,
+   "price": 1.062925100326538,
+   "date": "2026-12-30",
+   "rsi": 29.8,
    "signals": [
     {
      "type": "SELL",
@@ -206,17 +206,17 @@
     "trades": 10,
     "wins": 4,
     "rule": 7.4,
-    "hold": -3.2,
+    "hold": -3.0,
     "worst": -2.4,
-    "since": "2022-03-10"
+    "since": "2022-03-11"
    }
   },
   "GBPUSD=X": {
    "name": "GBP/USD",
    "group": "Forex",
-   "price": 1.277791976928711,
-   "date": "2026-12-29",
-   "rsi": 28.7,
+   "price": 1.273236632347107,
+   "date": "2026-12-30",
+   "rsi": 24.0,
    "signals": [
     {
      "type": "SELL",
@@ -248,17 +248,17 @@
     "trades": 8,
     "wins": 3,
     "rule": 4.1,
-    "hold": -2.7,
+    "hold": -2.6,
     "worst": -1.9,
-    "since": "2022-03-10"
+    "since": "2022-03-11"
    }
   },
   "JPY=X": {
    "name": "USD/JPY",
    "group": "Forex",
-   "price": 162.58299255371094,
-   "date": "2026-12-29",
-   "rsi": 78.0,
+   "price": 162.73599243164062,
+   "date": "2026-12-30",
+   "rsi": 76.6,
    "signals": [
     {
      "type": "BUY",
@@ -290,17 +290,17 @@
     "trades": 4,
     "wins": 4,
     "rule": 9.7,
-    "hold": 39.7,
+    "hold": 38.2,
     "worst": 0.1,
-    "since": "2022-03-10"
+    "since": "2022-03-11"
    }
   },
   "NGN=X": {
    "name": "USD/NGN",
    "group": "Forex",
-   "price": 1394.9599609375,
-   "date": "2026-12-29",
-   "rsi": 86.1,
+   "price": 1391.43994140625,
+   "date": "2026-12-30",
+   "rsi": 77.8,
    "signals": [
     {
      "type": "SELL",
@@ -332,9 +332,9 @@
     "trades": 8,
     "wins": 2,
     "rule": -5.7,
-    "hold": 235.2,
+    "hold": 234.3,
     "worst": -2.4,
-    "since": "2022-03-10"
+    "since": "2022-03-11"
    }
   },
   "BTC-USD": {
@@ -374,9 +374,9 @@
     "trades": 13,
     "wins": 4,
     "rule": -23.7,
-    "hold": 19.8,
+    "hold": 19.5,
     "worst": -19.1,
-    "since": "2022-02-18"
+    "since": "2022-02-19"
    }
   },
   "ETH-USD": {
@@ -416,9 +416,9 @@
     "trades": 9,
     "wins": 4,
     "rule": 14.9,
-    "hold": -44.9,
+    "hold": -44.5,
     "worst": -28.5,
-    "since": "2022-02-18"
+    "since": "2022-02-19"
    }
   }
  },
@@ -435,6 +435,48 @@
   "ETH-USD": "2026-10-19 SELL"
  },
  "news": [
+  {
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798683245000
+  },
+  {
+   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798673218000
+  },
+  {
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "source": "CNBC",
+   "ts": 1798672394000
+  },
+  {
+   "title": "Here\u2019s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798669194000
+  },
+  {
+   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798668687000
+  },
+  {
+   "title": "Fed officials float larger rate hikes as inflation progress stalls",
+   "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798667173000
+  },
+  {
+   "title": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
+   "link": "https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-climb-in-the-us-dollar-after-hawkish-fed-minutes-5108007",
+   "source": "Investing.com",
+   "ts": 1798666955000
+  },
   {
    "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
    "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -472,40 +514,10 @@
    "ts": 1798657785000
   },
   {
-   "title": "Bittensor co-founder pledges to repay users after $39M hack",
-   "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798655150000
-  },
-  {
-   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798647692000
-  },
-  {
-   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798646341000
-  },
-  {
    "title": "Treasury yields rise for second day as investors brace for Fed minutes",
    "link": "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181",
    "source": "Investing.com",
    "ts": 1798640439000
-  },
-  {
-   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-   "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798638537000
-  },
-  {
-   "title": "Here\u2019s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798636830000
   },
   {
    "title": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
@@ -544,12 +556,6 @@
    "ts": 1798540450000
   },
   {
-   "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
-   "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
-   "source": "Investing.com",
-   "ts": 1798496241000
-  },
-  {
    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "source": "CNBC",
@@ -572,12 +578,6 @@
    "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
    "source": "CNBC",
    "ts": 1798041391000
-  },
-  {
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "source": "CNBC",
-   "ts": 1798041345000
   }
  ]
 }
