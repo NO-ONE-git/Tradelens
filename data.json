@@ -1,12 +1,12 @@
 {
- "updated": 1798684874050,
+ "updated": 1798714317236,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
    "group": "Gold",
-   "price": 3564.199951171875,
-   "date": "2026-12-29",
-   "rsi": 30.9,
+   "price": 3533.60009765625,
+   "date": "2026-12-30",
+   "rsi": 28.9,
    "signals": [
     {
      "type": "SELL",
@@ -38,17 +38,17 @@
     "trades": 6,
     "wins": 3,
     "rule": 60.6,
-    "hold": 82.1,
+    "hold": 83.7,
     "worst": -2.2,
-    "since": "2022-03-13"
+    "since": "2022-03-14"
    }
   },
   "AAPL": {
    "name": "Apple",
    "group": "Stocks",
-   "price": 343.3999938964844,
-   "date": "2026-12-29",
-   "rsi": 39.3,
+   "price": 339.9800109863281,
+   "date": "2026-12-30",
+   "rsi": 38.1,
    "signals": [
     {
      "type": "SELL",
@@ -80,7 +80,7 @@
     "trades": 8,
     "wins": 1,
     "rule": -21.6,
-    "hold": 118.2,
+    "hold": 116.0,
     "worst": -11.3,
     "since": "2022-03-15"
    }
@@ -88,9 +88,9 @@
   "MSFT": {
    "name": "Microsoft",
    "group": "Stocks",
-   "price": 461.8399963378906,
-   "date": "2026-12-29",
-   "rsi": 42.8,
+   "price": 462.1700134277344,
+   "date": "2026-12-30",
+   "rsi": 52.5,
    "signals": [
     {
      "type": "SELL",
@@ -122,7 +122,7 @@
     "trades": 5,
     "wins": 1,
     "rule": -16.8,
-    "hold": 59.4,
+    "hold": 59.5,
     "worst": -8.9,
     "since": "2022-03-15"
    }
@@ -130,9 +130,9 @@
   "NVDA": {
    "name": "Nvidia",
    "group": "Stocks",
-   "price": 140.11000061035156,
-   "date": "2026-12-29",
-   "rsi": 58.9,
+   "price": 136.6699981689453,
+   "date": "2026-12-30",
+   "rsi": 53.3,
    "signals": [
     {
      "type": "SELL",
@@ -164,7 +164,7 @@
     "trades": 7,
     "wins": 3,
     "rule": 8.8,
-    "hold": 495.0,
+    "hold": 480.4,
     "worst": -6.5,
     "since": "2022-03-15"
    }
@@ -340,9 +340,9 @@
   "BTC-USD": {
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48033.078125,
-   "date": "2026-12-29",
-   "rsi": 63.5,
+   "price": 49938.203125,
+   "date": "2026-12-30",
+   "rsi": 69.0,
    "signals": [
     {
      "type": "SELL",
@@ -374,7 +374,7 @@
     "trades": 13,
     "wins": 4,
     "rule": -23.7,
-    "hold": 19.5,
+    "hold": 24.2,
     "worst": -19.1,
     "since": "2022-02-19"
    }
@@ -382,9 +382,9 @@
   "ETH-USD": {
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1536.2314453125,
-   "date": "2026-12-29",
-   "rsi": 65.7,
+   "price": 1594.556884765625,
+   "date": "2026-12-30",
+   "rsi": 72.0,
    "signals": [
     {
      "type": "SELL",
@@ -416,7 +416,7 @@
     "trades": 9,
     "wins": 4,
     "rule": 14.9,
-    "hold": -44.5,
+    "hold": -42.4,
     "worst": -28.5,
     "since": "2022-02-19"
    }
@@ -436,13 +436,61 @@
  },
  "news": [
   {
+   "title": "Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
+   "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+   "source": "Investing.com",
+   "ts": 1798713567000
+  },
+  {
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798712750000
+  },
+  {
+   "title": "Trump hits refined copper imports with 15% import tariff",
+   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+   "source": "Investing.com",
+   "ts": 1798712301000
+  },
+  {
+   "title": "Reaction to US imposing import tariffs on refined copper",
+   "link": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
+   "source": "Investing.com",
+   "ts": 1798710871000
+  },
+  {
+   "title": "Sterling today: Pound heads for worst year since 2022 as dollar dominates",
+   "link": "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543",
+   "source": "Investing.com",
+   "ts": 1798710729000
+  },
+  {
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798706309000
+  },
+  {
+   "title": "Here\u2019s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798696800000
+  },
+  {
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798693747000
+  },
+  {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "ts": 1798683245000
   },
   {
-   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "ts": 1798673218000
@@ -452,12 +500,6 @@
    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
    "source": "CNBC",
    "ts": 1798672394000
-  },
-  {
-   "title": "Here\u2019s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798669194000
   },
   {
    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -478,12 +520,6 @@
    "ts": 1798666955000
   },
   {
-   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-   "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798661065000
-  },
-  {
    "title": "Prediction market traders are split on rate outlook for 2027",
    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
    "source": "CNBC",
@@ -496,22 +532,10 @@
    "ts": 1798659821000
   },
   {
-   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-   "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798659507000
-  },
-  {
    "title": "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
    "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
    "source": "Investing.com",
    "ts": 1798658357000
-  },
-  {
-   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-   "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798657785000
   },
   {
    "title": "Treasury yields rise for second day as investors brace for Fed minutes",
@@ -526,34 +550,10 @@
    "ts": 1798626729000
   },
   {
-   "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
-   "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
-   "source": "Investing.com",
-   "ts": 1798582271000
-  },
-  {
-   "title": "Dollar reaches 22-month high as Fed minutes loom",
-   "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
-   "source": "Investing.com",
-   "ts": 1798572998000
-  },
-  {
    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
    "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
    "source": "CNBC",
    "ts": 1798555867000
-  },
-  {
-   "title": "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
-   "link": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
-   "source": "Investing.com",
-   "ts": 1798553639000
-  },
-  {
-   "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
-   "link": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
-   "source": "Investing.com",
-   "ts": 1798540450000
   },
   {
    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
