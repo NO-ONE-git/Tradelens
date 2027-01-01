@@ -1,5 +1,5 @@
 {
- "updated": 1798822033613,
+ "updated": 1798843537704,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -436,6 +436,12 @@
  },
  "news": [
   {
+   "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
+   "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798823619000
+  },
+  {
    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
    "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -494,12 +500,6 @@
    "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "ts": 1798738321000
-  },
-  {
-   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-   "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798736369000
   },
   {
    "title": "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
