@@ -1,5 +1,5 @@
 {
- "updated": 1798791428969,
+ "updated": 1798822033613,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -436,6 +436,36 @@
  },
  "news": [
   {
+   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798820053000
+  },
+  {
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798810383000
+  },
+  {
+   "title": "Here\u2019s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798810263000
+  },
+  {
+   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798806041000
+  },
+  {
+   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798803793000
+  },
+  {
    "title": "Loonie ends 2026 on a sour note, drops about 5% for the year",
    "link": "https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495",
    "source": "Investing.com",
@@ -472,40 +502,16 @@
    "ts": 1798736369000
   },
   {
-   "title": "Here\u2019s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798726218000
-  },
-  {
    "title": "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
    "link": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771",
    "source": "Investing.com",
    "ts": 1798726027000
   },
   {
-   "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
-   "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798720829000
-  },
-  {
-   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-   "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798720200000
-  },
-  {
    "title": "Breaking down the dollar\u2019s future as the world\u2019s leading currency",
    "link": "https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670",
    "source": "Investing.com",
    "ts": 1798718177000
-  },
-  {
-   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-   "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798712750000
   },
   {
    "title": "Reaction to US imposing import tariffs on refined copper",
@@ -518,12 +524,6 @@
    "link": "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543",
    "source": "Investing.com",
    "ts": 1798710729000
-  },
-  {
-   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798706309000
   },
   {
    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
