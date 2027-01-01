@@ -1,5 +1,5 @@
 {
- "updated": 1798742637011,
+ "updated": 1798763595235,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -80,9 +80,9 @@
     "trades": 8,
     "wins": 1,
     "rule": -21.6,
-    "hold": 116.0,
+    "hold": 113.9,
     "worst": -11.3,
-    "since": "2022-03-15"
+    "since": "2022-03-16"
    }
   },
   "MSFT": {
@@ -122,9 +122,9 @@
     "trades": 5,
     "wins": 1,
     "rule": -16.8,
-    "hold": 59.5,
+    "hold": 57.3,
     "worst": -8.9,
-    "since": "2022-03-15"
+    "since": "2022-03-16"
    }
   },
   "NVDA": {
@@ -164,17 +164,17 @@
     "trades": 7,
     "wins": 3,
     "rule": 8.8,
-    "hold": 480.4,
+    "hold": 465.5,
     "worst": -6.5,
-    "since": "2022-03-15"
+    "since": "2022-03-16"
    }
   },
   "EURUSD=X": {
    "name": "EUR/USD",
    "group": "Forex",
-   "price": 1.062925100326538,
-   "date": "2026-12-30",
-   "rsi": 29.8,
+   "price": 1.059714913368225,
+   "date": "2026-12-31",
+   "rsi": 25.1,
    "signals": [
     {
      "type": "SELL",
@@ -206,17 +206,17 @@
     "trades": 10,
     "wins": 4,
     "rule": 7.4,
-    "hold": -3.0,
+    "hold": -3.4,
     "worst": -2.4,
-    "since": "2022-03-11"
+    "since": "2022-03-14"
    }
   },
   "GBPUSD=X": {
    "name": "GBP/USD",
    "group": "Forex",
-   "price": 1.273236632347107,
-   "date": "2026-12-30",
-   "rsi": 24.0,
+   "price": 1.2700831890106201,
+   "date": "2026-12-31",
+   "rsi": 17.8,
    "signals": [
     {
      "type": "SELL",
@@ -250,15 +250,15 @@
     "rule": 4.1,
     "hold": -2.6,
     "worst": -1.9,
-    "since": "2022-03-11"
+    "since": "2022-03-14"
    }
   },
   "JPY=X": {
    "name": "USD/JPY",
    "group": "Forex",
-   "price": 162.73599243164062,
-   "date": "2026-12-30",
-   "rsi": 76.6,
+   "price": 162.427001953125,
+   "date": "2026-12-31",
+   "rsi": 68.0,
    "signals": [
     {
      "type": "BUY",
@@ -290,17 +290,17 @@
     "trades": 4,
     "wins": 4,
     "rule": 9.7,
-    "hold": 38.2,
+    "hold": 37.1,
     "worst": 0.1,
-    "since": "2022-03-11"
+    "since": "2022-03-14"
    }
   },
   "NGN=X": {
    "name": "USD/NGN",
    "group": "Forex",
-   "price": 1391.43994140625,
-   "date": "2026-12-30",
-   "rsi": 77.8,
+   "price": 1393.300048828125,
+   "date": "2026-12-31",
+   "rsi": 78.3,
    "signals": [
     {
      "type": "SELL",
@@ -332,9 +332,9 @@
     "trades": 8,
     "wins": 2,
     "rule": -5.7,
-    "hold": 234.3,
+    "hold": 234.8,
     "worst": -2.4,
-    "since": "2022-03-11"
+    "since": "2022-03-14"
    }
   },
   "BTC-USD": {
@@ -371,12 +371,12 @@
     }
    ],
    "past": {
-    "trades": 13,
+    "trades": 12,
     "wins": 4,
-    "rule": -23.7,
-    "hold": 24.2,
+    "rule": -19.4,
+    "hold": 29.7,
     "worst": -19.1,
-    "since": "2022-02-19"
+    "since": "2022-02-20"
    }
   },
   "ETH-USD": {
@@ -416,9 +416,9 @@
     "trades": 9,
     "wins": 4,
     "rule": 14.9,
-    "hold": -42.4,
+    "hold": -39.4,
     "worst": -28.5,
-    "since": "2022-02-19"
+    "since": "2022-02-20"
    }
   }
  },
@@ -436,6 +436,24 @@
  },
  "news": [
   {
+   "title": "Loonie ends 2026 on a sour note, drops about 5% for the year",
+   "link": "https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495",
+   "source": "Investing.com",
+   "ts": 1798757857000
+  },
+  {
+   "title": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+   "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+   "source": "Investing.com",
+   "ts": 1798750685000
+  },
+  {
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+   "source": "Investing.com",
+   "ts": 1798743260000
+  },
+  {
    "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
    "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -452,12 +470,6 @@
    "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "ts": 1798736369000
-  },
-  {
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
-   "source": "Investing.com",
-   "ts": 1798735698000
   },
   {
    "title": "Here\u2019s what happened in crypto today",
@@ -488,12 +500,6 @@
    "link": "https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670",
    "source": "Investing.com",
    "ts": 1798718177000
-  },
-  {
-   "title": "Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
-   "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
-   "source": "Investing.com",
-   "ts": 1798713567000
   },
   {
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
@@ -542,12 +548,6 @@
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
    "source": "CNBC",
    "ts": 1798659821000
-  },
-  {
-   "title": "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
-   "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
-   "source": "Investing.com",
-   "ts": 1798658357000
   },
   {
    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
