@@ -1,5 +1,5 @@
 {
- "updated": 1798843537704,
+ "updated": 1798860578597,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -374,9 +374,9 @@
     "trades": 12,
     "wins": 4,
     "rule": -19.4,
-    "hold": 28.1,
+    "hold": 32.8,
     "worst": -19.1,
-    "since": "2022-02-20"
+    "since": "2022-02-21"
    }
   },
   "ETH-USD": {
@@ -416,9 +416,9 @@
     "trades": 9,
     "wins": 4,
     "rule": 14.9,
-    "hold": -39.3,
+    "hold": -38.0,
     "worst": -28.5,
-    "since": "2022-02-20"
+    "since": "2022-02-21"
    }
   }
  },
