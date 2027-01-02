@@ -1,5 +1,5 @@
 {
- "updated": 1798860578597,
+ "updated": 1798889341063,
  "markets": {
   "GC=F": {
    "name": "Gold (futures)",
@@ -340,9 +340,9 @@
   "BTC-USD": {
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49323.1875,
-   "date": "2026-12-31",
-   "rsi": 64.7,
+   "price": 47345.84765625,
+   "date": "2027-01-01",
+   "rsi": 55.0,
    "signals": [
     {
      "type": "SELL",
@@ -374,7 +374,7 @@
     "trades": 12,
     "wins": 4,
     "rule": -19.4,
-    "hold": 32.8,
+    "hold": 27.5,
     "worst": -19.1,
     "since": "2022-02-21"
    }
@@ -382,9 +382,9 @@
   "ETH-USD": {
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1597.609375,
-   "date": "2026-12-31",
-   "rsi": 67.5,
+   "price": 1548.7593994140625,
+   "date": "2027-01-01",
+   "rsi": 53.9,
    "signals": [
     {
      "type": "SELL",
@@ -416,7 +416,7 @@
     "trades": 9,
     "wins": 4,
     "rule": 14.9,
-    "hold": -38.0,
+    "hold": -39.9,
     "worst": -28.5,
     "since": "2022-02-21"
    }
@@ -435,6 +435,18 @@
   "ETH-USD": "2026-10-19 SELL"
  },
  "news": [
+  {
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798879860000
+  },
+  {
+   "title": "China proposes AI law requiring companies to keep systems under control",
+   "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ts": 1798875060000
+  },
   {
    "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
    "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -488,18 +500,6 @@
    "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
    "source": "Investing.com",
    "ts": 1798743260000
-  },
-  {
-   "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
-   "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798740000000
-  },
-  {
-   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-   "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ts": 1798738321000
   },
   {
    "title": "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
